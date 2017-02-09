@@ -1,7 +1,7 @@
 ## Introduction
 This tutorial first walks you through a bit of introduction to containers and docker -
-* [What is a Linux Container?](../Containers)
-* [What is docker?](../Docker)
+* [What is a Linux Container?](https://github.com/mangalaman93/dspark/wiki/Containers)
+* [What is docker?](https://github.com/mangalaman93/dspark/wiki/Docker)
 
 ## Setup Spark using docker containers
 
