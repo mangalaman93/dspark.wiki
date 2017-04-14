@@ -27,3 +27,4 @@ This tutorial first walks you through a bit of introduction to containers and do
 * Digital Ocean DNS blog series https://www.digitalocean.com/community/tutorial_series/an-introduction-to-managing-dns
 * LABEL docker images https://medium.com/microscaling-systems/labelling-automated-builds-on-docker-hub-f3d073fb8e1
 * Enterprise grade docker registry https://github.com/vmware/harbor
+* Share PID namespace between containers https://www.guidodiepen.nl/2017/04/accessing-container-contents-from-another-container/
